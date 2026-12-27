@@ -7,6 +7,7 @@ import FunStuffs from "./components/FunStuffs";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import BlogPage from "./components/BlogPage";
+import BirthdaysPage from "./components/BirthdaysPage";
 import TextFirstAgi from "./components/TextFirstAgi";
 import "./App.css";
 
@@ -15,6 +16,10 @@ const App = () => {
 
   if (pathname === "/blog") {
     return <BlogPage />;
+  }
+
+  if (pathname === "/birthdays") {
+    return <BirthdaysPage />;
   }
 
   if (pathname === "/blog/text-first-agi") {

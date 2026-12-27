@@ -34,6 +34,10 @@
       "destination": "/blog/index.html"
     },
     {
+      "source": "/birthdays",
+      "destination": "/birthdays/index.html"
+    },
+    {
       "source": "/blog/text-first-agi",
       "destination": "/blog/text-first-agi/index.html"
     },

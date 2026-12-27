@@ -36,7 +36,7 @@ const person = {
 };
 
 const wrap = (inner) => `<main style="max-width:760px;margin:0 auto;padding:32px 20px;font-family:'DM Sans',system-ui,sans-serif;color:#0f172a;background:#f8f7f2;line-height:1.6">${inner}</main>`;
-const nav = `<nav><a href="/">Sibi Narendran</a> · <a href="/blog">Blog</a> · <a href="/ai-2027-tracker">AI 2027 tracker</a> · <a href="/ai-2029">AI 2029</a> · <a href="https://dooza.ai">Dooza</a></nav>`;
+const nav = `<nav><a href="/">Sibi Narendran</a> · <a href="/birthdays">Birthdays</a> · <a href="/blog">Blog</a> · <a href="/ai-2027-tracker">AI 2027 tracker</a> · <a href="/ai-2029">AI 2029</a> · <a href="https://dooza.ai">Dooza</a></nav>`;
 
 const routes = [
   {
@@ -97,6 +97,14 @@ const routes = [
 <li><a href="/ai-2027-tracker">AI 2027 vs reality: a live tracker</a> (19 Oct 2026). Every dated AI 2027 prediction next to what has really happened, with sources.</li>
 <li><a href="/blog/text-first-agi">We may not need a 3D world to begin building AGI</a> (22 Aug 2026). Today's LLMs can be training wheels; a persistent text world could be where continuously learning agents develop.</li>
 </ul>`),
+  },
+  {
+    path: '/birthdays',
+    title: 'Birthdays | Sibi Narendran',
+    description: 'Birthday snapshots, milestones, and notes from Sibi Narendran, founder of Dooza.',
+    type: 'website',
+    jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', url: `${SITE}/birthdays`, name: 'Sibi Narendran Birthdays', author: person }],
+    bodyFromComponent: 'src/components/BirthdaysPage.jsx',
   },
   {
     path: '/blog/text-first-agi',
