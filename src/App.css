@@ -289,6 +289,10 @@
 .birthday-reel-frame { aspect-ratio: 9 / 16; background: #040d0c; border: 1px solid rgba(15, 23, 42, .18); border-radius: 12px; box-shadow: 0 18px 40px rgba(15, 23, 42, .16); overflow: hidden; }
 .birthday-chapter--dark .birthday-reel-frame { border-color: rgba(204, 233, 116, .24); box-shadow: 0 22px 48px rgba(0, 0, 0, .42); }
 .birthday-reel-frame video, .birthday-reel-frame img { display: block; height: 100%; object-fit: cover; width: 100%; }
+.birthday-reel-trigger { cursor: pointer; display: block; padding: 0; position: relative; width: 100%; }
+.birthday-reel-trigger::after { background: linear-gradient(to top, rgba(4, 13, 12, .42), transparent 45%); content: ""; inset: 0; pointer-events: none; position: absolute; }
+.birthday-reel-play { align-items: center; background: rgba(11, 33, 31, .82); backdrop-filter: blur(6px); border: 1.5px solid rgba(255, 255, 255, .85); border-radius: 999px; color: #fff; display: flex; height: 3.5rem; justify-content: center; left: 50%; position: absolute; top: 50%; transform: translate(-50%, -50%); transition: transform .2s ease, background .2s ease; width: 3.5rem; z-index: 2; }
+.birthday-reel-trigger:hover .birthday-reel-play { background: var(--teal); transform: translate(-50%, -50%) scale(1.08); }
 
 .birthday-media-placeholder { align-items: center; background: var(--soft); border: 1px dashed rgba(15, 23, 42, .22); color: var(--muted); display: flex; font-family: var(--mono); font-size: .72rem; justify-content: center; letter-spacing: .06em; min-height: 15rem; padding: 2rem; text-align: center; text-transform: uppercase; }
 

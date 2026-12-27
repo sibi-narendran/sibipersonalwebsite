@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import Footer from './Footer';
 
 const birthdays = [
@@ -23,6 +24,7 @@ const birthdays = [
         src: '/birthdays-22-kulasamy-kovil.jpg',
         alt: 'Sibi at Kulasamy Kovil on his 22nd birthday',
         caption: 'Kulasamy Kovil with Mom · Age 22',
+        eager: true,
       },
     ],
   },
@@ -32,11 +34,10 @@ const birthdays = [
     kicker: 'AGE 21 · DEC 2025 · LILLE & SIX COUNTRIES',
     title: 'Better to play and die rather than spectate.',
     theme: 'dark',
-    quote: 'No money, no business, no job — just perseverance and the belief that AI would be an incomparable turning point in history.',
     paragraphs: [
       'My “vanavasam” had already begun after leaving my father’s business. Business-wise and emotionally, it was my lowest point of all time.',
       'Right in the middle of that chapter, I went back to France to meet and celebrate my birthday with friends in Lille, and traveled across 6 countries.',
-      'I had no money, no business, and no job — only perseverance and the conviction that I was on the right path. Better to play and die rather than spectate.',
+      'I had not much money, no business, and no job — only perseverance and the conviction that I was on the right path, believing AI would be an incomparable turning point in history. Better to play and die rather than spectate.',
     ],
     mediaLayout: 'reel-pair',
     media: [
@@ -46,11 +47,14 @@ const birthdays = [
         src: '/birthdays/lille-age21.jpg',
         alt: 'Sibi celebrating his 21st birthday in Lille, France',
         caption: 'Lille, France · Age 21',
+        eager: true,
       },
       {
         type: 'video',
         src: '/birthdays/highlight_3_age21_349d.mp4',
-        caption: 'France & Lille · Clip',
+        poster: '/birthdays/thumb_age21.jpg',
+        alt: 'Play Age 21 France & Lille video',
+        caption: 'France & Lille · Tap to play',
       },
     ],
   },
@@ -63,17 +67,14 @@ const birthdays = [
     paragraphs: [
       'Went to Goa with family because Dad wanted to give me a treat.',
     ],
-    mediaLayout: 'reel-pair',
+    mediaLayout: 'reel-single',
     media: [
       {
         type: 'video',
         src: '/birthdays/highlight_1_age20_733d.mp4',
-        caption: 'Goa · Clip 01',
-      },
-      {
-        type: 'video',
-        src: '/birthdays/highlight_2_age20_730d.mp4',
-        caption: 'Goa · Clip 02',
+        poster: '/birthdays/thumb_age20.jpg',
+        alt: 'Play Age 20 Goa video',
+        caption: 'Goa · Tap to play',
       },
     ],
   },
@@ -86,11 +87,58 @@ const birthdays = [
     paragraphs: [
       'Celebrated on a boat on the Seine River in Paris during my BBA.',
     ],
-    mediaLayout: 'placeholder',
-    placeholderLabel: 'Paris · Dec 2023 — Photos & video coming soon',
-    media: [],
+    mediaLayout: 'reel-single',
+    media: [
+      {
+        type: 'video',
+        src: '/birthdays/highlight_2_age20_730d.mp4',
+        poster: '/birthdays/thumb_age19.jpg',
+        alt: 'Play Age 19 Paris video',
+        caption: 'Paris · Tap to play',
+      },
+    ],
   },
 ];
+
+const ClickToPlayVideo = ({ src, poster, alt }) => {
+  const [playing, setPlaying] = useState(false);
+
+  if (playing) {
+    return (
+      <div className="birthday-reel-frame">
+        <video
+          src={src}
+          poster={poster}
+          controls
+          autoPlay
+          playsInline
+        />
+      </div>
+    );
+  }
+
+  return (
+    <button
+      type="button"
+      className="birthday-reel-frame birthday-reel-trigger"
+      onClick={() => setPlaying(true)}
+      aria-label={alt || 'Play video'}
+    >
+      <img
+        src={poster}
+        alt={alt || 'Video thumbnail'}
+        loading="eager"
+        decoding="async"
+        fetchPriority="high"
+      />
+      <span className="birthday-reel-play" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+          <path d="M8 5.14v14l11-7-11-7z" />
+        </svg>
+      </span>
+    </button>
+  );
+};
 
 const BirthdaysPage = () => (
   <div className="birthdays-page">
@@ -153,55 +201,44 @@ const BirthdaysPage = () => (
                   <p key={idx}>{text}</p>
                 ))}
               </div>
-
-              {entry.quote && (
-                <blockquote className="birthday-quote">
-                  “{entry.quote}”
-                </blockquote>
-              )}
             </div>
 
             <div className={`birthday-chapter__media birthday-chapter__media--${entry.mediaLayout}`}>
-              {entry.media.length > 0 ? (
-                entry.media.map((item) => (
-                  <figure
-                    key={item.src}
-                    className={`birthday-media-card birthday-media-card--${item.type}`}
-                  >
-                    {item.type === 'video' ? (
-                      <div className="birthday-reel-frame">
-                        <video
-                          src={item.src}
-                          controls
-                          playsInline
-                          preload="metadata"
-                        />
-                      </div>
-                    ) : item.frame === 'portrait' ? (
-                      <div className="birthday-reel-frame">
-                        <img
-                          src={item.src}
-                          alt={item.alt || entry.title}
-                          loading="lazy"
-                        />
-                      </div>
-                    ) : (
-                      <div className="birthday-photo-frame">
-                        <img
-                          src={item.src}
-                          alt={item.alt || entry.title}
-                          loading="lazy"
-                        />
-                      </div>
-                    )}
-                    {item.caption && <figcaption>{item.caption}</figcaption>}
-                  </figure>
-                ))
-              ) : (
-                <div className="birthday-media-placeholder">
-                  <span>{entry.placeholderLabel}</span>
-                </div>
-              )}
+              {entry.media.map((item) => (
+                <figure
+                  key={item.src}
+                  className={`birthday-media-card birthday-media-card--${item.type}`}
+                >
+                  {item.type === 'video' ? (
+                    <ClickToPlayVideo
+                      src={item.src}
+                      poster={item.poster}
+                      alt={item.alt}
+                    />
+                  ) : item.frame === 'portrait' ? (
+                    <div className="birthday-reel-frame">
+                      <img
+                        src={item.src}
+                        alt={item.alt || entry.title}
+                        loading="eager"
+                        decoding="async"
+                        fetchPriority="high"
+                      />
+                    </div>
+                  ) : (
+                    <div className="birthday-photo-frame">
+                      <img
+                        src={item.src}
+                        alt={item.alt || entry.title}
+                        loading="eager"
+                        decoding="async"
+                        fetchPriority="high"
+                      />
+                    </div>
+                  )}
+                  {item.caption && <figcaption>{item.caption}</figcaption>}
+                </figure>
+              ))}
             </div>
           </div>
         </section>
