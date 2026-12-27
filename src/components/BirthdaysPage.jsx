@@ -38,12 +38,19 @@ const birthdays = [
       'Right in the middle of that chapter, I went back to France to meet and celebrate my birthday with friends in Lille, and traveled across 6 countries.',
       'I had no money, no business, and no job — only perseverance and the conviction that I was on the right path. Better to play and die rather than spectate.',
     ],
-    mediaLayout: 'reel-single',
+    mediaLayout: 'reel-pair',
     media: [
+      {
+        type: 'image',
+        frame: 'portrait',
+        src: '/birthdays/lille-age21.jpg',
+        alt: 'Sibi celebrating his 21st birthday in Lille, France',
+        caption: 'Lille, France · Age 21',
+      },
       {
         type: 'video',
         src: '/birthdays/highlight_3_age21_349d.mp4',
-        caption: 'France & Lille · Age 21',
+        caption: 'France & Lille · Clip',
       },
     ],
   },
@@ -168,6 +175,14 @@ const BirthdaysPage = () => (
                           controls
                           playsInline
                           preload="metadata"
+                        />
+                      </div>
+                    ) : item.frame === 'portrait' ? (
+                      <div className="birthday-reel-frame">
+                        <img
+                          src={item.src}
+                          alt={item.alt || entry.title}
+                          loading="lazy"
                         />
                       </div>
                     ) : (
