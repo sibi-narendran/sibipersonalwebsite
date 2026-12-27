@@ -57,11 +57,11 @@ const Ventures = () => {
                   <span className="venture-index">02</span>
                   <h3>Interio Square</h3>
                   <p className="venture-meta">Interior design · Founded in 2023 at age 18</p>
-                  <div className="venture-stat"><strong>~$2M</strong><span>yearly sales now</span></div>
+                  <div className="venture-stat"><strong>$2M AR</strong><span>interiors division</span></div>
                 </div>
               </div>
               <div className="venture-story">
-                <p>Interio Square was my second and hardest venture. I started it with confidence, but quickly realized it was far tougher than I imagined. I had to handle both sales and production without proper systems, no software, no showroom, and not even machinery, we outsourced almost everything. It was mistake after mistake. I was trying to bootstrap it from scratch and got punched in the gut over and over again. Originally, it was just supposed to be a summer trial before I left to study in France. But I couldn&apos;t walk away, I didn&apos;t have the heart to shut it down. So I dropped out. After months of relentless grind, the business finally turned a corner. We became profitable, and today Interio Square is nearing $2M in yearly sales. It now funds my next company, an AI venture tackling U.S. healthcare billing.</p>
+                <p>Interio Square was my second and hardest venture. I started it with confidence, but quickly realized it was far tougher than I imagined. I had to handle both sales and production without proper systems, no software, no showroom, and not even machinery, we outsourced almost everything. It was mistake after mistake. I was trying to bootstrap it from scratch and got punched in the gut over and over again. Originally, it was just supposed to be a summer trial before I left to study in France. But I couldn&apos;t walk away, I didn&apos;t have the heart to shut it down. So I dropped out. After months of relentless grind, the business finally turned a corner. We became profitable, and today Interio Square is at $2M AR. It now funds my next company, an AI venture tackling U.S. healthcare billing.</p>
               </div>
             </article>
 
