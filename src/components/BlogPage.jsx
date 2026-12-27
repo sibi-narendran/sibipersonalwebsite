@@ -12,9 +12,9 @@ const posts = [
     href: '/spreadsheet-killed-a-job-grew-one',
   },
   {
-    date: '07 NOV 2026',
-    title: 'AI is closer to industrialization than to any other technology',
-    excerpt: 'Power and Progress by Acemoglu and Johnson, applied to AI: why it looks like industrialization, not the internet, and who gets the gains.',
+    date: '27 DEC 2026',
+    title: 'AI is the Renaissance and Industrialization together — 100× bigger and 10× faster',
+    excerpt: 'Why AI is the printing press, the scientific revolution, steam, and electricity firing at once — 280× inference cost drop, 40–60 year historical lags vs. 3-year global adoption, and what builders should do.',
     href: '/ai-is-industrialization-not-another-gadget',
   },
   {
