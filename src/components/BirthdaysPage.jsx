@@ -93,7 +93,6 @@ const BirthdaysPage = () => (
         <nav className="birthdays-nav" aria-label="Primary">
           <a href="/">Portfolio</a>
           <a href="/blog">Blog</a>
-          <a href="/ai-2027-tracker">AI 2027</a>
         </nav>
       </div>
     </header>
