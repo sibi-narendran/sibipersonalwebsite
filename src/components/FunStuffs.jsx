@@ -4,6 +4,7 @@ import songVideo from '../assets/song.mp4';
 import swimPoster from '../assets/sibi-swim-poster.jpg';
 import sibiSongPoster from '../assets/sibi-song-poster.jpg';
 import guitarSongPoster from '../assets/guitar-song-poster.jpg';
+import weightLossPhoto from '../assets/sibi-20kg-weight-loss.jpg';
 
 const FunStuffs = () => {
   return (
@@ -42,6 +43,35 @@ const FunStuffs = () => {
                   They didn&apos;t think I&apos;d actually do it swim in freezing water at 3 AM.
                   But I never back down from a challenge not for money, just for fun.
                 </p>
+              </div>
+            </div>
+
+            {/* 20 kg Weight Loss Section */}
+            <div className="mt-16 sm:mt-20">
+              <h3 className="text-xl sm:text-2xl text-center mb-8 sm:mb-12 text-gray-600">
+                Lost 20 kg and dropped to 60 kg by April 2025
+              </h3>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12 items-center">
+                {/* Photo - Left */}
+                <div className="text-center">
+                  <img
+                    src={weightLossPhoto}
+                    alt="Sibi Narendran after losing 20 kg and dropping to 60 kg by April 2025"
+                    className="w-full max-w-xs mx-auto rounded-lg shadow-lg"
+                    loading="lazy"
+                  />
+                </div>
+
+                {/* Content - Right */}
+                <div>
+                  <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
+                    I stopped making excuses, started giving a damn, and dropped 20 kg — getting
+                    down to 60 kg by April 2025. Same rule as building companies: decide what
+                    matters, stay consistent every single day, and let the results speak for
+                    themselves.
+                  </p>
+                </div>
               </div>
             </div>
 
