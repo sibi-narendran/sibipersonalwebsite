@@ -2,7 +2,7 @@ const birthdays = [
   {
     age: 'AGE 22 · KULASAMY KOVIL',
     title: 'I can afford to dream again.',
-    note: 'Went to Kulasamy Kovil with Mom. Morally, my highest point. I had less money than before vanavasam, yet the most happiness and true financial freedom I have felt since leaving my dad’s company. Right before this, Dooza hit $4K MRR at 90% margin. Moving up in ticket size, finally figuring out US sales, and aiming big again — for the first time in a long time, I can afford to dream again.',
+    note: 'Went to Kulasamy Kovil with Mom. Morally, my highest point. I had less money than before vanavasam, yet the most happiness and true financial freedom I have felt since leaving my dad’s company. Right before this, Dooza hit $4K MRR at 90% margin. Moving up in ticket size, finally figuring out US sales, and aiming big again — targeting $100K MRR by June 2027. For the first time in a long time, I can afford to dream again.',
     media: [
       {
         type: 'image',
