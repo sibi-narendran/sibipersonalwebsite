@@ -22,13 +22,13 @@ const Ventures = () => {
                 <div className="venture-intro">
                   <span className="venture-index">01</span>
                   <h3>Suresh Timbers</h3>
-                  <p className="venture-meta">Digital marketing and sales · Started in 2021 at age 16</p>
-                  <div className="venture-stat"><strong>$130K</strong><span>monthly sales now</span></div>
+                  <p className="venture-meta">Digital marketing &amp; sales · Chennai office while at Loyola</p>
+                  <div className="venture-stat"><strong>$1.56M AR</strong><span>digital sales in ~8 mos · ~$10M AR overall</span></div>
                 </div>
                 <div className="venture-image"><img src={sureshTimbersImage} alt="Suresh Timbers Business" /></div>
               </div>
               <div className="venture-story">
-                <p>When I was 16, I took over digital marketing for my father&apos;s company, Suresh Timbers. At the time, sales were around $10,000/month. I made a bold bet, scaled the ad budget and launched multiple high-production video shoots. But for the first three months, nothing worked. Zero sales. Everyone turned against me, my own team, my father, even the company wanted to pull the plug. The pressure was intense. I was still a teenager, carrying the weight of the business on my shoulders. But I didn&apos;t quit. I doubled down, waited, and finally got results the following month. That early failure, rejection, and eventual comeback built something deeper in me, resilience under pressure.</p>
+                <p>When I took over digital marketing for my father&apos;s company, Suresh Timbers, I ran a dedicated office in Chennai while studying at Loyola College. Digital sales were around $120K AR when I stepped in. I made a bold bet, scaled the ad budget, and launched multiple high-production video shoots. For the first three months, nothing worked—zero sales. Everyone turned against me: my own team, my father, even the company wanted to pull the plug. The pressure was intense, carrying that weight as a teenager. I didn&apos;t quit. I doubled down, waited, and broke through the following month—scaling digital sales from $120K AR to $1.56M AR in around 8 months. Today, my father&apos;s overall business does around $10M AR. That early failure, rejection, and comeback built something deeper in me: resilience under pressure.</p>
               </div>
               <div className="venture-video-feature">
                 <div className="venture-video-copy">
