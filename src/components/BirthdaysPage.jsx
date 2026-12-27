@@ -15,13 +15,27 @@ const birthdays = [
     age: 'AGE 21 · LILLE & SIX COUNTRIES',
     title: 'Six countries, then the lowest point of my life.',
     note: 'Flew back to France to celebrate with friends in Lille and traveled across 6 countries. Right after that trip, my “vanavasam” began after leaving my father’s business. No money, no business, no job — nothing except perseverance and the belief that I was on the right path, and that AI would be an incomparable turning point in history. Better to play and die rather than spectate. Business-wise and emotionally, my lowest point of all time.',
-    media: [],
+    media: [
+      {
+        type: 'video',
+        src: '/birthdays/highlight_3_age21_349d.mp4',
+      },
+    ],
   },
   {
     age: 'AGE 20 · GOA',
     title: 'Goa with family.',
     note: 'Went to Goa with family because Dad wanted to give me a treat.',
-    media: [],
+    media: [
+      {
+        type: 'video',
+        src: '/birthdays/highlight_1_age20_733d.mp4',
+      },
+      {
+        type: 'video',
+        src: '/birthdays/highlight_2_age20_730d.mp4',
+      },
+    ],
   },
   {
     age: 'AGE 19 · PARIS',
